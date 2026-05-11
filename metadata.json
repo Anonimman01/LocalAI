@@ -1,0 +1,6 @@
+{
+  "name": "NeuroLite AI",
+  "description": "A full-stack mini-LLM inference simulation interface built with React, Node.js, and simulated local models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
